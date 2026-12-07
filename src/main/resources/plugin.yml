@@ -1,0 +1,17 @@
+name: AnchorTest
+version: 1.0.0
+main: dev.anchortest.AnchorTestPlugin
+api-version: '1.21'
+description: Respawn anchor speed test minigame
+commands:
+  anchortest:
+    description: Start the respawn anchor speed test
+    usage: /anchortest [cancel|setarena|reload]
+    aliases: [anchor]
+permissions:
+  anchortest.use:
+    description: Allows taking the anchor test
+    default: true
+  anchortest.admin:
+    description: Allows setting the arena and reloading
+    default: op

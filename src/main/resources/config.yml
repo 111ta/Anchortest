@@ -1,0 +1,29 @@
+# 시험 시간(초)
+duration-seconds: 10
+
+# 시작 전 카운트다운(초). 이 동안은 점수에 안 들어가요.
+countdown-seconds: 3
+
+# Top cps 를 계산하는 구간(초). 이 구간 안에서 가장 많이 터뜨린 개수를 초당으로 환산해요.
+top-window-seconds: 2
+
+# 시험 시작할 때 지급하는 개수
+items:
+  anchors: 128
+  glowstone: 128
+
+# 점수 = (초당 정박기 수) x 100
+# 점수가 min 이상이면 해당 등급이 붙어요. 이름에는 <red> 같은 색 태그를 쓸 수 있어요.
+ratings:
+  - min: 0
+    name: "<gray>Beginner"
+  - min: 150
+    name: "<white>Casual"
+  - min: 250
+    name: "<green>Decent"
+  - min: 350
+    name: "<aqua>Good"
+  - min: 450
+    name: "<red>Cracked"
+  - min: 600
+    name: "<light_purple>Godlike"
